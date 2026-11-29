@@ -31,3 +31,16 @@ Thumbs.db
 
 # Local notebook backups
 backups/
+
+
+# Generated datasets and model-ready arrays
+data/processed/
+
+# Saved preprocessing and model artifacts
+artifacts/
+
+# NumPy arrays and serialized Python objects
+*.npy
+*.npz
+*.joblib
+*.pkl
